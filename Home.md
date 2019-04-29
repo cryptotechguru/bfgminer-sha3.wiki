@@ -23,7 +23,7 @@ See [[Release Notes]]
   * If you want both, run: `sh reconfigure-combo.sh`
 * Run `make`
 
-## Ubuntu Resources
+### Ubuntu Resources
 * AMD GPU drivers download: https://www.amd.com/en/support
 * AMD GPU opencl howto: https://linuxconfig.org/install-opencl-for-the-amdgpu-open-source-drivers-on-debian-and-ubuntu
 
