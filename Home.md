@@ -14,7 +14,7 @@ See [[Release Notes]]
 
 ## Ubuntu
 
-* Get the source: `git clone https://github.com/Equibit/bfgminer.git`
+* Get the source: `git clone https://github.com/cryptotechguru/bfgminer-sha3.git`
 * Run `./autogen.sh` and resolve any missing dependencies
   * Typically `sudo apt install uthash-dev libjansson-dev libcurl4-openssl-dev libncursesw5-dev`
 * Configure the build
