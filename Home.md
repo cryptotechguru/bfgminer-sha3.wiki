@@ -2,6 +2,8 @@ See [[Release Notes]]
 
 # Installation
 
+You will likely want to run a local [Tesseract node](https://github.com/cryptotechguru/tesseract-core/wiki) for your miner.
+
 ## Windows binaries
 
 * Download and unpack [tesr-miner.0427.zip](https://www.dropbox.com/s/lmcjfls3o26mxtp/tesr-miner.0427.zip?dl=0) to your local drive
