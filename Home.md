@@ -8,7 +8,7 @@ See [[Release Notes]]
 * Optionally customize `start-bfgminer.bat`
   * Generate a miner address by running this command in the `tesr-node` folder:
   * `tesseract-cli.exe -datadir=data getnewaddress miner bech32`
-  * You should get an address that looks like `tntesr1qrappns9a3rvhz6xtegh9nywcazmq3kt08z0ec6`
+  * You should get an address that looks like `tsrtest1qqfagf3xx0gdgq54pz68tmsr98wjmrncgu2wusf` (testnet addresses start with `tsrtest`)
   * Replace the address in `start-bfgminer.bat` with your own after the `--generate-to` option
   * If you changed the RPC name or password in `data\tesseract.conf` you will have to update them here too
 
